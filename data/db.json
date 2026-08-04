@@ -1,0 +1,61 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "description": "Over-ear Bluetooth headphones with noise cancellation and 30-hour battery life.",
+      "price": 59.99,
+      "image_url": "https://images.unsplash.com/photo-1567928513899-997d98489fbd?w=400&h=300&fit=crop&auto=format&q=60",
+      "stock": 25
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "description": "Tactile mechanical keyboard with RGB backlighting and hot-swappable switches.",
+      "price": 89.5,
+      "image_url": "https://images.unsplash.com/photo-1545112719-ce81d7de0b71?w=400&h=300&fit=crop&auto=format&q=60",
+      "stock": 15
+    },
+    {
+      "id": 3,
+      "name": "Smart Water Bottle",
+      "description": "Insulated bottle that tracks your hydration and glows to remind you to drink.",
+      "price": 34,
+      "image_url": "https://images.unsplash.com/photo-1544003484-3cd181d17917?w=400&h=300&fit=crop&auto=format&q=60",
+      "stock": 40
+    },
+    {
+      "id": 4,
+      "name": "Canvas Backpack",
+      "description": "Durable canvas backpack with a padded laptop sleeve and multiple pockets.",
+      "price": 45.75,
+      "image_url": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=400&h=300&fit=crop&auto=format&q=60",
+      "stock": 20
+    },
+    {
+      "id": 5,
+      "name": "Desk Lamp",
+      "description": "Adjustable LED desk lamp with three brightness settings and USB charging port.",
+      "price": 27.99,
+      "image_url": "https://images.unsplash.com/photo-1605194004886-56d82f482d53?w=400&h=300&fit=crop&auto=format&q=60",
+      "stock": 30
+    },
+    {
+      "id": 6,
+      "name": "Running Shoes",
+      "description": "Lightweight running shoes with breathable mesh and cushioned soles.",
+      "price": 72,
+      "image_url": "https://images.unsplash.com/photo-1562183241-b937e95585b6?w=400&h=300&fit=crop&auto=format&q=60",
+      "stock": 18
+    }
+  ],
+  "orders": [],
+  "orderItems": [],
+  "counters": {
+    "users": 0,
+    "products": 6,
+    "orders": 0,
+    "orderItems": 0
+  }
+}
